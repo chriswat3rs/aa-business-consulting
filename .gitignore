@@ -1,0 +1,27 @@
+# OS junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+*~
+*.swp
+
+# Editor
+.vscode/
+.idea/
+*.sublime-*
+
+# Node (por si se agrega build)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Documentos fuente del cliente (confidenciales — no publicar)
+Brief Web A&A.docx
+MAN_ID_COR_AA.pdf
+
+# Archivos temporales de build
+*.log
+*.tmp
+.cache/
